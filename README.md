@@ -9,7 +9,7 @@ Dataco is a global retail supply-chain business selling across multiple markets,
 
 ## Objectives
 The objectives of this dashboard is to turn Dataco global's raw order and shipping logs into a clear, decision-ready reporting tool that allow stakeholders to:
-* Track tpp-level KPIs(Total Sales Total Quantity Sold, Total Profit, Average Delivery Time) with Year on Year comparison.
+* Track top-level KPIs(Total Sales Total Quantity Sold, Total Profit, Average Delivery Time) with Year on Year comparison.
 * Compare sales performance across markets, products and customer segments.
 * Monitor profitability by department an sales trends over time.
 * Identify product categories with the highest late delivery risk to improve shipping reliability.
@@ -31,3 +31,21 @@ Before building the dashboard, the raw dataset 180,519 order records) was cleane
 * Grouped all calculated DAX metrics inside dedicated Measures tables to keep model clean and easy to maintain.
 
 ## Detailed Findings And Analysis
+* Strong top-line revenue and profitability: Dataco global generated $36.78M in totl sales across 384K units sold, producing $3.97M in total profit.
+* Core profit drivers: On the more insights page, Fan shop leads all departments in total profit(~$1.05M+) followed by Apparel, Golf and Footwear showing that handful of departments genearate the bulk of the compny's earnings.
+* Consistent sales monitoring across time and regions: The sales over time line chart and sales by department and region visual allow leadership to spot seasonal peaks, dips and regional revenue concentration at a glance.
+* Customer & market breakdown: Slicrs for customer segment, order region and category name pair with sales by market, sales by product and sales by segment on the home page, making it easy to isolate which customer groups derive the largest revenue shae.
+
+## Recommendations
+* Focus inventory and marketing on top profit departments: Protect stock availability and promotional budgets for Fan shop, Apparel, Golf and Footwear as they drive the largest share of profit.
+* Use the late delivery risk by category chart to investigate the top 3-5 delayed categories- checking whether carrier selection, warehouse dispatch times or shipping lad-time promises need adjustment.
+* Filter Order Profit Per Order for negative-profit rows in FactSales to catch heavy discounting, high shipping costs or unprofitable product/region combinations.
+* Continue monitoring Average Delivery Time alongside Total Sales each quarter so revenue growth doesn't come at the cost of slower fulfillment
+
+## Tools Used
+* Microsoft Power BI: Data modeling(Star schema), DAX calculations, interactive report designs, slicers and page navigators(Home/More Insights)
+* Power Query: Data cleaning, transformation and splitting dataset into fact and dimension tables.
+* DAX(Data Analysis Expressions): Building KPI cards, Year over Year variance measures and calculated metrics stored in dedicated Measures table
+
+## Conclusion
+The Datac Global Dashboard turns 180519 raw order and shipping records into a clean, interactive two-page reporting solution. By connecting sales, profitability, customer segmentation and delivery performance in a single star-schema a model, it gives business leaders a clea view of what drives revenue($36.78) and profut ($3.97M) while pinpointing where fulfillment risk needs attention.
