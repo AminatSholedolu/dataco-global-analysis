@@ -9,3 +9,17 @@ Dataco is a global retail supply-chain business selling across multiple markets,
 
 ## Objectives
 The objectives of this dashboard is to turn Dataco global's raw order and shipping logs into a clear, decision-ready reporting tool that allow stakeholders to:
+* Track tpp-level KPIs(Total Sales Total Quantity Sold, Total Profit, Average Delivery Time) with Year on Year comparison.
+* Compare sales performance across markets, products and customer segments.
+* Monitor profitability by department an sales trends over time.
+* Identify product categories with the highest late delivery risk to improve shipping reliability.
+  
+## Data Overview 
+
+## Key Findings 
+* The business generated $36.78M in total sales, 384K units sold and $3.97M in total profit and averaging 3.50 days er delivery
+* Fan shop leads all departments in profit followed by Apparel, golf and footwear-making these the core profit drivers.
+* Revenue is broken down clearly by market, product and customer segment o the home page allowing quick filtering to see which segments drive the largest share of revenue.
+* The lae delivery risk by category chart sufaes whch product ines face the highest shipping delays, giving operations a targeted list for logistics review
+
+## 
